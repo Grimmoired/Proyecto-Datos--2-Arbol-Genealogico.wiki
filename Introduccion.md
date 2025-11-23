@@ -9,4 +9,4 @@ Este proyecto integra multiples conceptos clave de la programacion orientada a e
 - Cálculo de distancia geográfica entre 2 puntos mediante la fórmula de Haversine.
 - Lectura y escritura de datos en JSON para persistencia de la informacion aun despues de cerrar el programa.
 
-El apartado visual y funcional del proyectose desarollo con especial cuidado para asegurarse de cumplir con las demandantes rubricas de evaluacion impuestas por el profesor.
+El apartado visual y funcional del proyecto se desarollo con especial cuidado para asegurarse de cumplir con las demandantes rubricas de evaluacion impuestas por el profesor.
