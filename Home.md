@@ -1,3 +1,5 @@
+Proyecto elaborado por Bryan David Abarca Quiros y Jorge Pablo Porras Alvarado
+
 Tabla de contenidos:
 
 [Introduccion](https://github.com/Grimmoired/Proyecto-Datos--2-Arbol-Genealogico/wiki/Introduccion)
